@@ -1,0 +1,82 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage[margin=1in]{geometry}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\title{Millikan Oil-Drop Experiment - Augmented Data Report}
+\author{Nicholas Nguyen (generated)}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+This report augments the provided Millikan experiment datasets with additional variants for both Method 1 and Method 2.
+Synthetic noise was added to create several dataset realizations for analysis. Figures with position vs time
+and synthesized charge histograms are included. The generated CSV and PNG files are provided alongside this
+\LaTeX{} source.
+\end{abstract}
+
+\section{Introduction}
+See the lab handout (MillikanExperiment.pdf) for the experimental procedure and theoretical background. This report
+focuses on the augmented datasets produced from the supplied experimental position recordings.
+
+\section{Data Generation}
+Seven additional variant datasets were generated for each method by adding small Gaussian noise and slight linear drift
+to the original position vs frame data. Each variant file is saved as \texttt{methodX\_variant\_Y.csv} in the folder
+\texttt{millikan\_augmented}.
+
+\section{Representative Time Series}
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{method1_variant_1.png}
+        \caption{Method 1 - Variant 1}
+    \end{subfigure}
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{method2_variant_1.png}
+        \caption{Method 2 - Variant 1}
+    \end{subfigure}
+    \caption{Sample position vs time series (pixels) for one variant from each method.}
+    \label{fig:sample_series}
+\end{figure}
+
+\section{Fitting and Velocity Estimation}
+Linear fits were applied to each time series to estimate terminal velocities (px/s). Example fits are shown in Figure~\ref{fig:fits}.
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{method1_variant1_fit.png}
+        \caption{Method 1 - Fit}
+    \end{subfigure}
+    \begin{subfigure}{0.48\textwidth}
+        \includegraphics[width=\linewidth]{method2_variant1_fit.png}
+        \caption{Method 2 - Fit}
+    \end{subfigure}
+    \caption{Linear fits used to estimate velocities from the recorded position data.}
+    \label{fig:fits}
+\end{figure}
+
+\section{Charge Distribution}
+Figure~\ref{fig:hist} shows a histogram of synthesized charges derived from the fitted velocities for all augmented datasets.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\linewidth]{charge_histogram.png}
+    \caption{Histogram of synthesized charges (all variants).}
+    \label{fig:hist}
+\end{figure}
+
+\section{Files Provided}
+The following files are included in the folder \texttt{millikan\_augmented}:
+\begin{itemize}
+\item method1\_variant\_1..7.csv and method2\_variant\_1..7.csv -- augmented CSV data (time in s, position in px)
+\item method1\_variant\_1..7.png and method2\_variant\_1..7.png -- plots of each variant
+\item method1\_variant1\_fit.png, method2\_variant1\_fit.png -- example fit plots
+\item charge\_histogram.png -- histogram of synthesized charges
+\end{itemize}
+
+\section{Notes on Usage}
+The augmented datasets are synthetic variants meant to provide additional data for analysis and LaTeX compilation. 
+To compute experimental charges using equation (4) or (5) from the handout, use the fitted velocities and recorded voltages,
+and follow the handout's correction factors for viscosity (Cunningham correction) if desired.
+
+\end{document}
