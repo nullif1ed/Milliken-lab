@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.9.24)  20 NOV 2025 18:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.9.24)  20 NOV 2025 18:11
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -108,8 +108,7 @@ tex.def
 File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count269
 \l__pdf_internal_box=\box53
-)
-No file millikan_report.aux.
+) (millikan_report.aux)
 \openout1 = `millikan_report.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 10.
@@ -212,9 +211,6 @@ Package pdftex.def Info: method2_variant_1.png  used on input line 36.
 [1
 
 {C:/Users/nicho/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
-
-LaTeX Warning: Reference `fig:fits' on page 2 undefined on input line 44.
-
 <method1_variant1_fit.png, id=15, 385.1991pt x 286.55055pt>
 File: method1_variant1_fit.png Graphic file (type png)
 <use method1_variant1_fit.png>
@@ -225,35 +221,25 @@ File: method2_variant1_fit.png Graphic file (type png)
 <use method2_variant1_fit.png>
 Package pdftex.def Info: method2_variant1_fit.png  used on input line 52.
 (pdftex.def)             Requested size: 225.4804pt x 167.73851pt.
-
-LaTeX Warning: Reference `fig:hist' on page 2 undefined on input line 60.
-
 <charge_histogram.png, id=17, 411.2163pt x 286.55055pt>
 File: charge_histogram.png Graphic file (type png)
 <use charge_histogram.png>
 Package pdftex.def Info: charge_histogram.png  used on input line 63.
 (pdftex.def)             Requested size: 328.82707pt x 229.1533pt.
-[2 <./method1_variant_1.png> <./method2_variant_1.png> <./method1_variant1_fit.
-png> <./method2_variant1_fit.png>] [3 <./charge_histogram.png>]
-(millikan_report.aux)
+ [2 <./method1_variant_1.png> <./method2_variant_1.png> <./method1_variant1_fit
+.png> <./method2_variant1_fit.png>] [3 <./charge_histogram.png>] (millikan_repo
+rt.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-04>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
- 3436 strings out of 474486
- 61065 string characters out of 5743755
+ 3438 strings out of 474486
+ 61174 string characters out of 5743755
  1929542 words of memory out of 5000000
  25734 multiletter control sequences out of 15000+600000
- 564045 words of font info for 56 fonts, out of 8000000 for 9000
+ 563738 words of font info for 55 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  57i,9n,65p,254b,470s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\nicho\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm
@@ -265,7 +251,7 @@ ype1/public/amsfonts/cm/cmr10.pfb><C:/Users/nicho/AppData/Local/Programs/MiKTeX
 s/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/nicho/AppData/Local
 /Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/nicho/AppDat
 a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on millikan_report.pdf (3 pages, 387316 bytes).
+Output written on millikan_report.pdf (3 pages, 387011 bytes).
 PDF statistics:
  63 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
